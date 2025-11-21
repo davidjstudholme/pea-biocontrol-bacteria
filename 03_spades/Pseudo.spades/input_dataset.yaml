@@ -1,0 +1,6 @@
+- "left reads":
+  - "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/Pseudo.1.fq.gz"
+  "orientation": "fr"
+  "right reads":
+  - "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/Pseudo.2.fq.gz"
+  "type": "paired-end"

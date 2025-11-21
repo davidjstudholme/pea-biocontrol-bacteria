@@ -1,0 +1,8 @@
+- "left reads":
+  - "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L3.spades/corrected/K11_L3.1.fq.00.0_0.cor.fastq.gz"
+  "orientation": "fr"
+  "right reads":
+  - "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L3.spades/corrected/K11_L3.2.fq.00.0_0.cor.fastq.gz"
+  "single reads":
+  - "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L3.spades/corrected/K11_L3._unpaired.00.0_0.cor.fastq.gz"
+  "type": "paired-end"

@@ -1,0 +1,1 @@
+B26b.scaffolds.fasta.cleaned.fna

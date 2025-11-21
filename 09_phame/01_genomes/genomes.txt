@@ -1,0 +1,61 @@
+### Type strains
+GCF_000196735.1 B. amyloliquefaciens DSM7
+GCF_003431885.1 B. methylotrophicus CBMB205
+GCF_000015785.2 B. amyloliquefaciens subsp plantarum FZB42
+GCF_001267695.1 B. velezensis KCTC 13012
+GCF_001461835.1 B. oryzicola KACC 18228
+GCF_000262045.1 B. siamensis KCTC 13613
+
+### K-11
+GCF_041520185.1 B. velezensis K11
+
+### Strains closely related to K11
+GCF_007673335.1 B. velezensis DE0372
+GCF_023712905.1 B. velezensis MSL 160.2
+GCF_021887605.1 B. velezensis UASWS1607-BA5
+GCF_019748655.1 B. velezensis S/N-302-OC-B3
+GCF_019458745.1 B. velezensis PMB04
+GCF_007672335.1 B. velezensis DE0432
+GCF_007682255.1 B. velezensis DE0064
+GCF_037844385.1 B. velezensis MTUC2
+
+### B. sp. EU07
+GCF_019997305.1 EU07
+
+### Strains closely related to EU07 and QST713
+GCF_004421045.1 B. amyloliquefaciens FS1092
+GCF_021228895.1 B. velezensis A4P130
+GCF_003986895.1 B. velezensis BE2
+GCF_007678125.1 B. velezensis DE0189 
+GCF_003073255.1 B. velezensis QST713 
+GCF_026156445.1 B. velezensis CHBv2
+GCF_001709055.1 B. velezensis CFSAN034339 
+GCF_019093835.1 B. amyloliquefaciens BK
+GCF_014791945.1 B. amyloliquefaciens INH2-4b
+GCF_028609625.1 B. velezensis DMW1
+GCF_003149795.1 B. amyloliquefaciens ALB79
+GCF_024300805.1 B. amyloliquefaciens KNU-28 
+GCF_001278635.1 B. amyloliquefaciens BS006 
+GCF_024134605.1 B. velezensis 2987tsa1 
+GCF_000817575.1 B. amyloliquefaciens TF28 
+GCF_034060585.1 B. velezensis Y-4 
+GCF_010671715.1 B. velezensis HU-91 
+GCF_009193045.1 B. velezensis BPC6 
+GCF_034061945.1 B. velezensis YN-2A
+GCF_026786545.1 B. velezensis NRRL B-59289 
+GCF_024138555.1 B. amyloliquefaciens TPS17 
+GCF_029866505.1 B. amyloliquefaciens MN-13 
+GCF_000341875.1 B. velezensis UCMB5036 
+GCF_009789615.1 B. velezensis BA-26
+GCF_029910295.1 B. velezensis PT4
+GCF_009738165.1 B. velezensis HN-Q-8 
+GCF_021559715.1 B. velezensis CF57
+GCF_012647845.1 B. velezensis UCMB5140 
+GCF_026787705.1 B. velezensis NRRL BD-154 
+GCF_001647965.1 B. velezensis AP194 
+GCF_041695455.1 B. velezensis EM5
+GCF_041695435.1 B. velezensis CM5
+GCF_041545455.1 B. velezensis UOX_CM19
+GCF_041695445.1 B. velezensis CM35
+
+

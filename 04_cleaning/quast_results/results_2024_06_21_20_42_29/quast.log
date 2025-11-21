@@ -1,0 +1,179 @@
+/data/djs217/anaconda3/envs/quast_env/bin/quast.py -s B26b.scaffolds.fasta K11_L3.scaffolds.fasta K11_L5.scaffolds.fasta Pseudo.scaffolds.fasta B26b.scaffolds.fasta.cleaned.fna K11_L3.scaffolds.fasta.cleaned.fna K11_L5.scaffolds.fasta.cleaned.fna Pseudo.scaffolds.fasta.cleaned.fna
+
+Version: 5.2.0
+
+System information:
+  OS: Linux-5.15.0-101-generic-x86_64-with-glibc2.35 (linux_64)
+  Python version: 3.10.13
+  CPUs number: 32
+
+Started: 2024-06-21 20:42:29
+
+Logging to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/quast.log
+NOTICE: Maximum number of threads is set to 8 (use --threads option to set it manually)
+
+CWD: /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning
+Main parameters: 
+  MODE: default, threads: 8, split scaffolds: true, min contig length: 500, min alignment length: 65, \
+  min alignment IDY: 95.0, ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Contigs:
+  Pre-processing...
+  1  B26b.scaffolds.fasta ==> B26b.scaffolds
+  1    breaking scaffolds into contigs:
+  1      4354 scaffolds (B26b.scaffolds) were broken into 4472 contigs (B26b.scaffolds_broken)
+  2  K11_L3.scaffolds.fasta ==> K11_L3.scaffolds
+  2    breaking scaffolds into contigs:
+  2      224 scaffolds (K11_L3.scaffolds) were broken into 227 contigs (K11_L3.scaffolds_broken)
+  3  K11_L5.scaffolds.fasta ==> K11_L5.scaffolds
+  3    breaking scaffolds into contigs:
+  3      86 scaffolds (K11_L5.scaffolds) were broken into 87 contigs (K11_L5.scaffolds_broken)
+  4  Pseudo.scaffolds.fasta ==> Pseudo.scaffolds
+  4    breaking scaffolds into contigs:
+  4      58 scaffolds (Pseudo.scaffolds) were broken into 64 contigs (Pseudo.scaffolds_broken)
+  5  B26b.scaffolds.fasta.cleaned.fna ==> B26b.scaffolds.fasta.cleaned
+  5    breaking scaffolds into contigs:
+  5      24 scaffolds (B26b.scaffolds.fasta.cleaned) were broken into 48 contigs (B26b.scaffolds.fasta.cleaned_broken)
+  6  K11_L3.scaffolds.fasta.cleaned.fna ==> K11_L3.scaffolds.fasta.cleaned
+  6    breaking scaffolds into contigs:
+  6      41 scaffolds (K11_L3.scaffolds.fasta.cleaned) were broken into 44 contigs (K11_L3.scaffolds.fasta.cleaned_broken)
+  7  K11_L5.scaffolds.fasta.cleaned.fna ==> K11_L5.scaffolds.fasta.cleaned
+  7    breaking scaffolds into contigs:
+  7      41 scaffolds (K11_L5.scaffolds.fasta.cleaned) were broken into 42 contigs (K11_L5.scaffolds.fasta.cleaned_broken)
+  8  Pseudo.scaffolds.fasta.cleaned.fna ==> Pseudo.scaffolds.fasta.cleaned
+  8    breaking scaffolds into contigs:
+  8      56 scaffolds (Pseudo.scaffolds.fasta.cleaned) were broken into 62 contigs (Pseudo.scaffolds.fasta.cleaned_broken)
+
+2024-06-21 20:42:38
+Running Basic statistics processor...
+  Contig files: 
+    1  B26b.scaffolds
+    2  B26b.scaffolds_broken
+    3  K11_L3.scaffolds
+    4  K11_L3.scaffolds_broken
+    5  K11_L5.scaffolds
+    6  K11_L5.scaffolds_broken
+    7  Pseudo.scaffolds
+    8  Pseudo.scaffolds_broken
+    9  B26b.scaffolds.fasta.cleaned
+    10 B26b.scaffolds.fasta.cleaned_broken
+    11 K11_L3.scaffolds.fasta.cleaned
+    12 K11_L3.scaffolds.fasta.cleaned_broken
+    13 K11_L5.scaffolds.fasta.cleaned
+    14 K11_L5.scaffolds.fasta.cleaned_broken
+    15 Pseudo.scaffolds.fasta.cleaned
+    16 Pseudo.scaffolds.fasta.cleaned_broken
+  Calculating N50 and L50...
+    1  B26b.scaffolds, N50 = 221590, L50 = 6, auN = 672577.8, Total length = 8846090, GC % = 45.24, # N's per 100 kbp =  56.94
+    2  B26b.scaffolds_broken, N50 = 121482, L50 = 16, auN = 210002.9, Total length = 8792684, GC % = 45.16, # N's per 100 kbp =  0.06
+    3  K11_L3.scaffolds, N50 = 231960, L50 = 5, auN = 315316.3, Total length = 4079987, GC % = 46.68, # N's per 100 kbp =  7.40
+    4  K11_L3.scaffolds_broken, N50 = 226289, L50 = 7, auN = 222257.8, Total length = 4079354, GC % = 46.68, # N's per 100 kbp =  0.02
+    5  K11_L5.scaffolds, N50 = 231960, L50 = 6, auN = 272244.7, Total length = 3994015, GC % = 46.40, # N's per 100 kbp =  2.68
+    6  K11_L5.scaffolds_broken, N50 = 231960, L50 = 6, auN = 263735.6, Total length = 3993676, GC % = 46.40, # N's per 100 kbp =  0.00
+    7  Pseudo.scaffolds, N50 = 226047, L50 = 9, auN = 279977.5, Total length = 6460752, GC % = 60.05, # N's per 100 kbp =  9.10
+    8  Pseudo.scaffolds_broken, N50 = 225628, L50 = 9, auN = 275338.7, Total length = 6460164, GC % = 60.05, # N's per 100 kbp =  0.00
+    9  B26b.scaffolds.fasta.cleaned, N50 = 789633, L50 = 2, auN = 1142590.3, Total length = 5203961, GC % = 35.20, # N's per 100 kbp =  50.00
+    10 B26b.scaffolds.fasta.cleaned_broken, N50 = 220032, L50 = 6, auN = 354382.8, Total length = 5200514, GC % = 35.20, # N's per 100 kbp =  0.02
+    11 K11_L3.scaffolds.fasta.cleaned, N50 = 231960, L50 = 5, auN = 324226.4, Total length = 3967642, GC % = 46.33, # N's per 100 kbp =  7.33
+    12 K11_L3.scaffolds.fasta.cleaned_broken, N50 = 226289, L50 = 7, auN = 228514.3, Total length = 3967351, GC % = 46.33, # N's per 100 kbp =  0.00
+    13 K11_L5.scaffolds.fasta.cleaned, N50 = 231960, L50 = 6, auN = 274093.9, Total length = 3967006, GC % = 46.33, # N's per 100 kbp =  2.45
+    14 K11_L5.scaffolds.fasta.cleaned_broken, N50 = 231960, L50 = 6, auN = 265510.8, Total length = 3966909, GC % = 46.33, # N's per 100 kbp =  0.00
+    15 Pseudo.scaffolds.fasta.cleaned, N50 = 226047, L50 = 9, auN = 280067.8, Total length = 6458661, GC % = 60.05, # N's per 100 kbp =  9.10
+    16 Pseudo.scaffolds.fasta.cleaned_broken, N50 = 225628, L50 = 9, auN = 275427.4, Total length = 6458073, GC % = 60.05, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Nx_plot.pdf
+  Drawing cumulative plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/GC_content_plot.pdf
+  Drawing B26b.scaffolds GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b.scaffolds_GC_content_plot.pdf
+  Drawing B26b.scaffolds_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b.scaffolds_broken_GC_content_plot.pdf
+  Drawing K11_L3.scaffolds GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3.scaffolds_GC_content_plot.pdf
+  Drawing K11_L3.scaffolds_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3.scaffolds_broken_GC_content_plot.pdf
+  Drawing K11_L5.scaffolds GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5.scaffolds_GC_content_plot.pdf
+  Drawing K11_L5.scaffolds_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5.scaffolds_broken_GC_content_plot.pdf
+  Drawing Pseudo.scaffolds GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo.scaffolds_GC_content_plot.pdf
+  Drawing Pseudo.scaffolds_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo.scaffolds_broken_GC_content_plot.pdf
+  Drawing B26b.scaffolds.fasta.cleaned GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b.scaffolds.fasta.cleaned_GC_content_plot.pdf
+  Drawing B26b.scaffolds.fasta.cleaned_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b.scaffolds.fasta.cleaned_broken_GC_content_plot.pdf
+  Drawing K11_L3.scaffolds.fasta.cleaned GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3.scaffolds.fasta.cleaned_GC_content_plot.pdf
+  Drawing K11_L3.scaffolds.fasta.cleaned_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3.scaffolds.fasta.cleaned_broken_GC_content_plot.pdf
+  Drawing K11_L5.scaffolds.fasta.cleaned GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5.scaffolds.fasta.cleaned_GC_content_plot.pdf
+  Drawing K11_L5.scaffolds.fasta.cleaned_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5.scaffolds.fasta.cleaned_broken_GC_content_plot.pdf
+  Drawing Pseudo.scaffolds.fasta.cleaned GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo.scaffolds.fasta.cleaned_GC_content_plot.pdf
+  Drawing Pseudo.scaffolds.fasta.cleaned_broken GC content plot...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo.scaffolds.fasta.cleaned_broken_GC_content_plot.pdf
+  Drawing Coverage histogram (bin size: 3x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/coverage_histogram.pdf
+  Drawing B26b.scaffolds coverage histogram (bin size: 14x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b-scaffolds_coverage_histogram.pdf
+  Drawing B26b.scaffolds_broken coverage histogram (bin size: 14x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b-scaffolds_broken_coverage_histogram.pdf
+  Drawing K11_L3.scaffolds coverage histogram (bin size: 6x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3-scaffolds_coverage_histogram.pdf
+  Drawing K11_L3.scaffolds_broken coverage histogram (bin size: 6x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3-scaffolds_broken_coverage_histogram.pdf
+  Drawing K11_L5.scaffolds coverage histogram (bin size: 5x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5-scaffolds_coverage_histogram.pdf
+  Drawing K11_L5.scaffolds_broken coverage histogram (bin size: 5x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5-scaffolds_broken_coverage_histogram.pdf
+  Drawing Pseudo.scaffolds coverage histogram (bin size: 3x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo-scaffolds_coverage_histogram.pdf
+  Drawing Pseudo.scaffolds_broken coverage histogram (bin size: 3x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo-scaffolds_broken_coverage_histogram.pdf
+  Drawing B26b.scaffolds.fasta.cleaned coverage histogram (bin size: 19x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b-scaffolds-fasta-cleaned_coverage_histogram.pdf
+  Drawing B26b.scaffolds.fasta.cleaned_broken coverage histogram (bin size: 18x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/B26b-scaffolds-fasta-cleaned_broken_coverage_histogram.pdf
+  Drawing K11_L3.scaffolds.fasta.cleaned coverage histogram (bin size: 11x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3-scaffolds-fasta-cleaned_coverage_histogram.pdf
+  Drawing K11_L3.scaffolds.fasta.cleaned_broken coverage histogram (bin size: 11x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L3-scaffolds-fasta-cleaned_broken_coverage_histogram.pdf
+  Drawing K11_L5.scaffolds.fasta.cleaned coverage histogram (bin size: 6x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5-scaffolds-fasta-cleaned_coverage_histogram.pdf
+  Drawing K11_L5.scaffolds.fasta.cleaned_broken coverage histogram (bin size: 6x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/K11_L5-scaffolds-fasta-cleaned_broken_coverage_histogram.pdf
+  Drawing Pseudo.scaffolds.fasta.cleaned coverage histogram (bin size: 3x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo-scaffolds-fasta-cleaned_coverage_histogram.pdf
+  Drawing Pseudo.scaffolds.fasta.cleaned_broken coverage histogram (bin size: 3x)...
+    saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/basic_stats/Pseudo-scaffolds-fasta-cleaned_broken_coverage_histogram.pdf
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2024-06-21 20:42:53
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2024-06-21 20:42:56
+RESULTS:
+  Text versions of total report are saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/report.html
+  PDF version (tables and plots) is saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/report.pdf
+  Icarus (contig browser) is saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/icarus.html
+  Log is saved to /data/djs217/PROJECTS/17_mahmut_bacteria/04_cleaning/quast_results/results_2024_06_21_20_42_29/quast.log
+
+Finished: 2024-06-21 20:42:56
+Elapsed time: 0:00:26.287743
+NOTICEs: 2; WARNINGs: 0; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

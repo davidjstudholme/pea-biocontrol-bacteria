@@ -1,0 +1,2 @@
+K11_L3.scaffolds.fasta.cleaned.fna
+K11_L5.scaffolds.fasta.cleaned.fna

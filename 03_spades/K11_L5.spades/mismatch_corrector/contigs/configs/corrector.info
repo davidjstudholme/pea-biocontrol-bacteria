@@ -1,0 +1,7 @@
+"bwa": "/usr/bin/bwa"
+"dataset": "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L5.spades/input_dataset.yaml"
+"log_filename": "log.properties"
+"max_nthreads": !!int "16"
+"output_dir": "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L5.spades/mismatch_corrector/contigs"
+"strategy": "mapped_squared"
+"work_dir": "/data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/K11_L5.spades/tmp/corrector_k4g2nqyp"

@@ -1,0 +1,6 @@
+./datasets download genome taxon 1390  --filename amyloliquefaciens.zip --include genome --assembly-source RefSeq
+
+./datasets download genome taxon 492670   --filename velezensis.zip --include genome --assembly-source RefSeq
+
+
+

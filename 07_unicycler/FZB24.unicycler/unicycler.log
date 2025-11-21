@@ -1,0 +1,171 @@
+
+Starting Unicycler (2024-08-23 08:00:26)
+----------------------------------------
+    Welcome to Unicycler, an assembly pipeline for bacterial genomes. Since you provided only short reads, Unicycler will essentially function as a SPAdes-optimiser. It will try many k-mer sizes, choose the best based on contig length and graph connectivity, and scaffold the graph using SPAdes repeat resolution.
+    For more information, please see https://github.com/rrwick/Unicycler
+
+Command: ./unicycler-runner.py -1 FZB24_r1_val_1.fq.gz -2 FZB24_r2_val_2.fq.gz -o FZB24.unicycler
+
+Unicycler version: v0.5.1
+Using 8 threads
+
+Making output directory:
+  /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler
+
+Dependencies:
+  Program       Version   Status  
+  spades.py     4.0.0     good    
+  racon                   not used
+  makeblastdb   2.12.0+   good    
+  tblastn       2.12.0+   good    
+
+
+Choosing k-mer range for assembly (2024-08-23 08:00:34)
+-------------------------------------------------------
+    Unicycler chooses a k-mer range for SPAdes based on the length of the input reads. It uses a wide range of many k-mer sizes to maximise the chance of finding an ideal assembly.
+
+SPAdes maximum k-mer: 127
+Median read length: 229
+K-mer range: 27, 53, 71, 87, 99, 111, 119, 127
+
+
+SPAdes assemblies (2024-08-23 08:00:41)
+---------------------------------------
+    Unicycler now uses SPAdes to assemble the short reads. It scores the assembly graph for each k-mer using the number of contigs (fewer is better) and the number of dead ends (fewer is better). The score function is 1/(c*(d+2)), where c is the contig count and d is the dead end count.
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27 --threads 8 --gfa11 --isolate -1 /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24_r1_val_1.fq.gz -2 /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24_r2_val_2.fq.gz -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53 --threads 8 --gfa11 --restart-from k27 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71 --threads 8 --gfa11 --restart-from k53 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71,87 --threads 8 --gfa11 --restart-from k71 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71,87,99 --threads 8 --gfa11 --restart-from k87 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71,87,99,111 --threads 8 --gfa11 --restart-from k99 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71,87,99,111,119 --threads 8 --gfa11 --restart-from k111 -m 1024
+
+spades.py -o /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly -k 27,53,71,87,99,111,119,127 --threads 8 --gfa11 --restart-from k119 -m 1024
+
+K-mer   Contigs   Dead ends   Score   
+   27       787          75   1.65e-05
+   53       401          67   3.61e-05
+   71       331          68   4.32e-05
+   87       212          67   6.84e-05
+   99       173          67   8.38e-05
+  111       158          67   9.17e-05 ← best
+  119       156          69   9.03e-05
+  127       150          71   9.13e-05
+
+Read depth filter: removed 59 contigs totalling 29627 bp
+Deleting /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/spades_assembly/
+
+
+Determining graph multiplicity (2024-08-23 08:34:15)
+----------------------------------------------------
+    Multiplicity is the number of times a sequence occurs in the underlying sequence. Single-copy contigs (those with a multiplicity of one, occurring only once in the underlying sequence) are particularly useful.
+
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/002_depth_filter.gfa
+
+
+Cleaning graph (2024-08-23 08:34:15)
+------------------------------------
+    Unicycler now performs various cleaning procedures on the graph to remove overlaps and simplify the graph structure. The end result is a graph ready for bridging.
+
+Graph overlaps removed
+
+Removed zero-length segments:
+    127, 131, 136, 140, 142, 149, 153
+
+Removed zero-length segments:
+    157
+
+Removed zero-length segments:
+    145
+
+Merged small segments:
+    147, 148, 150, 154, 155, 156
+
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/003_overlaps_removed.gfa
+
+    Unicycler now selects a set of anchor contigs from the single-copy contigs. These are the contigs which will be connected via bridges to form the final assembly.
+
+47 anchor segments (3,805,215 bp) out of 143 total segments (3,842,335 bp)
+
+
+Creating SPAdes contig bridges (2024-08-23 08:34:15)
+----------------------------------------------------
+    SPAdes uses paired-end information to perform repeat resolution (RR) and produce contigs from the assembly graph. SPAdes saves the graph paths corresponding to these contigs in the contigs.paths file. When one of these paths contains two or more anchor contigs, Unicycler can create a bridge from the path.
+
+                                                                                          Bridge
+Start                                    Path                                    End     quality
+    6   89 → -138 → 79 → 69 → 93 → -139 → 98 → 109 → 73 → -75 → 85 → -119 → 94   28         16.5
+    9              92 → 105 → 99 → 141 → -78 → -81 → -91 → 95 → 102              41         22.4
+   28    89 → 137 → 79 → 70 → 93 → 133 → 98 → 108 → 73 → -76 → 85 → -120 → 94    37         16.5
+   40                                    -90                                     30         63.2
+   41             92 → -107 → 99 → -140 → -78 → -80 → -91 → 96 → 102             14         22.8
+
+
+Creating loop unrolling bridges (2024-08-23 08:34:15)
+-----------------------------------------------------
+    When a SPAdes contig path connects an anchor contig with the middle contig of a simple loop, Unicycler concludes that the sequences are contiguous (i.e. the loop is not a separate piece of DNA). It then uses the read depth of the middle and repeat contigs to guess the number of times to traverse the loop and makes a bridge.
+
+No loop unrolling bridges made
+
+
+Applying bridges (2024-08-23 08:34:15)
+--------------------------------------
+    Unicycler now applies to the graph in decreasing order of quality. This ensures that when multiple, contradictory bridges exist, the most supported option is used.
+
+Bridge type   Start → end   Path                                       Quality
+SPAdes           40 → 30    -90                                         63.223
+SPAdes           41 → 14    92, -107, 99, -140, -78, -80, -91, 96,      22.802
+                            102                                               
+SPAdes            9 → 41    92, 105, 99, 141, -78, -81, -91, 95, 102    22.403
+SPAdes            6 → 28    89, -138, 79, 69, 93, -139, 98, 109, 73,    16.545
+                            -75, 85, -119, 94                                 
+SPAdes           28 → 37    89, 137, 79, 70, 93, 133, 98, 108, 73,      16.505
+                            -76, 85, -120, 94                                 
+
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/004_bridges_applied.gfa
+
+
+Bridged assembly graph (2024-08-23 08:34:15)
+--------------------------------------------
+    The assembly is now mostly finished and no more structural changes will be made. Ideally the assembly graph should now have one contig per replicon and no erroneous contigs (i.e. a complete assembly). If there are more contigs, then the assembly is not complete.
+
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/005_final_clean.gfa
+
+Component   Segments   Links   Length      N50       Longest segment   Status    
+    total         94      96   3,830,232   188,633           472,077             
+        1          1       0     472,077   472,077           472,077   incomplete
+        2          1       0     456,888   456,888           456,888   incomplete
+        3          1       0     256,779   256,779           256,779   incomplete
+        4         43      57     810,726    95,988           238,607   incomplete
+        5          1       0     211,599   211,599           211,599   incomplete
+        6          1       0     193,373   193,373           193,373   incomplete
+        7          3       2     238,757   188,633           188,633   incomplete
+        8          1       0     151,357   151,357           151,357   incomplete
+        9          1       0     138,629   138,629           138,629   incomplete
+       10          1       0     129,501   129,501           129,501   incomplete
+       11         11      14     131,207   105,930           105,930   incomplete
+       12         14      15     326,563    92,904           104,237   incomplete
+       13          1       0      84,168    84,168            84,168   incomplete
+       14          1       0      73,744    73,744            73,744   incomplete
+       15          1       0      67,395    67,395            67,395   incomplete
+       16          1       0      22,277    22,277            22,277   incomplete
+       17          1       0      19,596    19,596            19,596   incomplete
+       18          1       0      18,072    18,072            18,072   incomplete
+       19          1       0      16,011    16,011            16,011   incomplete
+       20          1       0       4,732     4,732             4,732   incomplete
+       21          1       0       3,445     3,445             3,445   incomplete
+       22          6       8       3,336     2,207             2,207   incomplete
+
+
+Assembly complete (2024-08-23 08:34:15)
+---------------------------------------
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/assembly.gfa
+Saving /data/djs217/PROJECTS/17_mahmut_bacteria/FZB24.unicycler/assembly.fasta
+

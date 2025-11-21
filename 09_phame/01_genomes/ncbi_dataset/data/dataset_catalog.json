@@ -1,0 +1,453 @@
+{
+"apiVersion": "V2",
+"assemblies": [
+{
+  "files": [
+    {
+      "filePath": "assembly_data_report.jsonl",
+      "fileType": "DATA_REPORT",
+      "uncompressedLengthBytes": "176449"
+    }
+  ]
+},{
+  "accession": "GCF_000817575.1",
+  "files": [
+    {
+      "filePath": "GCF_000817575.1/GCF_000817575.1_ASM81757v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4037780"
+    }
+  ]
+},{
+  "accession": "GCF_001278635.1",
+  "files": [
+    {
+      "filePath": "GCF_001278635.1/GCF_001278635.1_ASM127863v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4233905"
+    }
+  ]
+},{
+  "accession": "GCF_003149795.1",
+  "files": [
+    {
+      "filePath": "GCF_003149795.1/GCF_003149795.1_ASM314979v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4032775"
+    }
+  ]
+},{
+  "accession": "GCF_004421045.1",
+  "files": [
+    {
+      "filePath": "GCF_004421045.1/GCF_004421045.1_ASM442104v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4294026"
+    }
+  ]
+},{
+  "accession": "GCF_014791945.1",
+  "files": [
+    {
+      "filePath": "GCF_014791945.1/GCF_014791945.1_ASM1479194v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4073440"
+    }
+  ]
+},{
+  "accession": "GCF_019093835.1",
+  "files": [
+    {
+      "filePath": "GCF_019093835.1/GCF_019093835.1_ASM1909383v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4322602"
+    }
+  ]
+},{
+  "accession": "GCF_019458745.1",
+  "files": [
+    {
+      "filePath": "GCF_019458745.1/GCF_019458745.1_ASM1945874v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3997983"
+    }
+  ]
+},{
+  "accession": "GCF_019997305.1",
+  "files": [
+    {
+      "filePath": "GCF_019997305.1/GCF_019997305.1_ASM1999730v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4263366"
+    }
+  ]
+},{
+  "accession": "GCF_024138555.1",
+  "files": [
+    {
+      "filePath": "GCF_024138555.1/GCF_024138555.1_ASM2413855v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4076209"
+    }
+  ]
+},{
+  "accession": "GCF_029866505.1",
+  "files": [
+    {
+      "filePath": "GCF_029866505.1/GCF_029866505.1_ASM2986650v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4085475"
+    }
+  ]
+},{
+  "accession": "GCF_000196735.1",
+  "files": [
+    {
+      "filePath": "GCF_000196735.1/GCF_000196735.1_ASM19673v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4030030"
+    }
+  ]
+},{
+  "accession": "GCF_000262045.1",
+  "files": [
+    {
+      "filePath": "GCF_000262045.1/GCF_000262045.1_KCTC_13613_01_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3832573"
+    }
+  ]
+},{
+  "accession": "GCF_001267695.1",
+  "files": [
+    {
+      "filePath": "GCF_001267695.1/GCF_001267695.1_ASM126769v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4092797"
+    }
+  ]
+},{
+  "accession": "GCF_001461835.1",
+  "files": [
+    {
+      "filePath": "GCF_001461835.1/GCF_001461835.1_ASM146183v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3979980"
+    }
+  ]
+},{
+  "accession": "GCF_001647965.1",
+  "files": [
+    {
+      "filePath": "GCF_001647965.1/GCF_001647965.1_ASM164796v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4044165"
+    }
+  ]
+},{
+  "accession": "GCF_001709055.1",
+  "files": [
+    {
+      "filePath": "GCF_001709055.1/GCF_001709055.1_ASM170905v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4268893"
+    }
+  ]
+},{
+  "accession": "GCF_003073255.1",
+  "files": [
+    {
+      "filePath": "GCF_003073255.1/GCF_003073255.1_ASM307325v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4286756"
+    }
+  ]
+},{
+  "accession": "GCF_003431885.1",
+  "files": [
+    {
+      "filePath": "GCF_003431885.1/GCF_003431885.1_ASM343188v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3978945"
+    }
+  ]
+},{
+  "accession": "GCF_003986895.1",
+  "files": [
+    {
+      "filePath": "GCF_003986895.1/GCF_003986895.1_ASM398689v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4266754"
+    }
+  ]
+},{
+  "accession": "GCF_007672335.1",
+  "files": [
+    {
+      "filePath": "GCF_007672335.1/GCF_007672335.1_ASM767233v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3994215"
+    }
+  ]
+},{
+  "accession": "GCF_007678125.1",
+  "files": [
+    {
+      "filePath": "GCF_007678125.1/GCF_007678125.1_ASM767812v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4296139"
+    }
+  ]
+},{
+  "accession": "GCF_007682255.1",
+  "files": [
+    {
+      "filePath": "GCF_007682255.1/GCF_007682255.1_ASM768225v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3998909"
+    }
+  ]
+},{
+  "accession": "GCF_009193045.1",
+  "files": [
+    {
+      "filePath": "GCF_009193045.1/GCF_009193045.1_ASM919304v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3982270"
+    }
+  ]
+},{
+  "accession": "GCF_009738165.1",
+  "files": [
+    {
+      "filePath": "GCF_009738165.1/GCF_009738165.1_ASM973816v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4054184"
+    }
+  ]
+},{
+  "accession": "GCF_009789615.1",
+  "files": [
+    {
+      "filePath": "GCF_009789615.1/GCF_009789615.1_ASM978961v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4085577"
+    }
+  ]
+},{
+  "accession": "GCF_010671715.1",
+  "files": [
+    {
+      "filePath": "GCF_010671715.1/GCF_010671715.1_ASM1067171v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4018174"
+    }
+  ]
+},{
+  "accession": "GCF_012647845.1",
+  "files": [
+    {
+      "filePath": "GCF_012647845.1/GCF_012647845.1_ASM1264784v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4030408"
+    }
+  ]
+},{
+  "accession": "GCF_019748655.1",
+  "files": [
+    {
+      "filePath": "GCF_019748655.1/GCF_019748655.1_ASM1974865v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3995806"
+    }
+  ]
+},{
+  "accession": "GCF_021228895.1",
+  "files": [
+    {
+      "filePath": "GCF_021228895.1/GCF_021228895.1_ASM2122889v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4293887"
+    }
+  ]
+},{
+  "accession": "GCF_021559715.1",
+  "files": [
+    {
+      "filePath": "GCF_021559715.1/GCF_021559715.1_ASM2155971v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4054183"
+    }
+  ]
+},{
+  "accession": "GCF_021887605.1",
+  "files": [
+    {
+      "filePath": "GCF_021887605.1/GCF_021887605.1_ASM2188760v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3998081"
+    }
+  ]
+},{
+  "accession": "GCF_023712905.1",
+  "files": [
+    {
+      "filePath": "GCF_023712905.1/GCF_023712905.1_ASM2371290v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4064594"
+    }
+  ]
+},{
+  "accession": "GCF_024134605.1",
+  "files": [
+    {
+      "filePath": "GCF_024134605.1/GCF_024134605.1_ASM2413460v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4139894"
+    }
+  ]
+},{
+  "accession": "GCF_026156445.1",
+  "files": [
+    {
+      "filePath": "GCF_026156445.1/GCF_026156445.1_ASM2615644v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4251523"
+    }
+  ]
+},{
+  "accession": "GCF_026786545.1",
+  "files": [
+    {
+      "filePath": "GCF_026786545.1/GCF_026786545.1_ASM2678654v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4024681"
+    }
+  ]
+},{
+  "accession": "GCF_026787705.1",
+  "files": [
+    {
+      "filePath": "GCF_026787705.1/GCF_026787705.1_ASM2678770v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4156042"
+    }
+  ]
+},{
+  "accession": "GCF_028609625.1",
+  "files": [
+    {
+      "filePath": "GCF_028609625.1/GCF_028609625.1_ASM2860962v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4073428"
+    }
+  ]
+},{
+  "accession": "GCF_029910295.1",
+  "files": [
+    {
+      "filePath": "GCF_029910295.1/GCF_029910295.1_ASM2991029v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4119823"
+    }
+  ]
+},{
+  "accession": "GCF_034060585.1",
+  "files": [
+    {
+      "filePath": "GCF_034060585.1/GCF_034060585.1_ASM3406058v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4034751"
+    }
+  ]
+},{
+  "accession": "GCF_034061945.1",
+  "files": [
+    {
+      "filePath": "GCF_034061945.1/GCF_034061945.1_ASM3406194v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4096718"
+    }
+  ]
+},{
+  "accession": "GCF_000015785.2",
+  "files": [
+    {
+      "filePath": "GCF_000015785.2/GCF_000015785.2_ASM1578v2_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3967637"
+    }
+  ]
+},{
+  "accession": "GCF_000341875.1",
+  "files": [
+    {
+      "filePath": "GCF_000341875.1/GCF_000341875.1_ASM34187v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "3959265"
+    }
+  ]
+},{
+  "accession": "GCF_007673335.1",
+  "files": [
+    {
+      "filePath": "GCF_007673335.1/GCF_007673335.1_ASM767333v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4123746"
+    }
+  ]
+},{
+  "accession": "GCF_037844385.1",
+  "files": [
+    {
+      "filePath": "GCF_037844385.1/GCF_037844385.1_ASM3784438v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4016041"
+    }
+  ]
+},{
+  "accession": "GCF_041520185.1",
+  "files": [
+    {
+      "filePath": "GCF_041520185.1/GCF_041520185.1_ASM4152018v1_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4006755"
+    }
+  ]
+},{
+  "accession": "GCF_041545455.1",
+  "files": [
+    {
+      "filePath": "GCF_041545455.1/GCF_041545455.1_UOX_CM19_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4293905"
+    }
+  ]
+},{
+  "accession": "GCF_041695435.1",
+  "files": [
+    {
+      "filePath": "GCF_041695435.1/GCF_041695435.1_064048E_CM5_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4293914"
+    }
+  ]
+},{
+  "accession": "GCF_041695445.1",
+  "files": [
+    {
+      "filePath": "GCF_041695445.1/GCF_041695445.1_064049E_CM35_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4293914"
+    }
+  ]
+},{
+  "accession": "GCF_041695455.1",
+  "files": [
+    {
+      "filePath": "GCF_041695455.1/GCF_041695455.1_064050E_EM5_genomic.fna",
+      "fileType": "GENOMIC_NUCLEOTIDE_FASTA",
+      "uncompressedLengthBytes": "4293913"
+    }
+  ]
+}]}

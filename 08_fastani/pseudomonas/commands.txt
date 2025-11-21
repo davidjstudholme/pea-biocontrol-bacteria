@@ -1,0 +1,4 @@
+./datasets download genome taxon 294  --filename Pfl.zip --include genome --assembly-source RefSeq
+
+
+

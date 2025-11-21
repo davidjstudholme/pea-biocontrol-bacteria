@@ -1,0 +1,208 @@
+
+SUMMARISING RUN PARAMETERS
+==========================
+Input filename: K11_FKDN240093289-1A_223TW2LT4_L3_2.fq.gz
+Trimming mode: paired-end
+Trim Galore version: 0.6.7
+Cutadapt version: 3.5
+Number of cores used for trimming: 1
+Quality Phred score cutoff: 30
+Quality encoding type selected: ASCII+33
+Using Illumina adapter for trimming (count: 6924). Second best hit was smallRNA (count: 15)
+Adapter sequence: 'AGATCGGAAGAGC' (Illumina TruSeq, Sanger iPCR; auto-detected)
+Maximum trimming error rate: 0.1 (default)
+Minimum required adapter overlap (stringency): 1 bp
+Minimum required sequence length for both reads before a sequence pair gets removed: 20 bp
+Output file will be GZIP compressed
+
+
+This is cutadapt 3.5 with Python 3.10.12
+Command line parameters: -j 1 -e 0.1 -q 30 -O 1 -a AGATCGGAAGAGC K11_FKDN240093289-1A_223TW2LT4_L3_2.fq.gz
+Processing reads on 1 core in single-end mode ...
+Finished in 92.22 s (29 µs/read; 2.04 M reads/minute).
+
+=== Summary ===
+
+Total reads processed:               3,138,639
+Reads with adapters:                 1,024,083 (32.6%)
+Reads written (passing filters):     3,138,639 (100.0%)
+
+Total basepairs processed:   470,795,850 bp
+Quality-trimmed:               5,900,038 bp (1.3%)
+Total written (filtered):    462,530,693 bp (98.2%)
+
+=== Adapter 1 ===
+
+Sequence: AGATCGGAAGAGC; Type: regular 3'; Length: 13; Trimmed: 1024083 times
+
+Minimum overlap: 1
+No. of allowed errors:
+1-9 bp: 0; 10-13 bp: 1
+
+Bases preceding removed adapters:
+  A: 36.5%
+  C: 26.1%
+  G: 20.8%
+  T: 16.5%
+  none/other: 0.1%
+
+Overview of removed sequences
+length	count	expect	max.err	error counts
+1	761711	784659.8	0	761711
+2	162483	196164.9	0	162483
+3	49872	49041.2	0	49872
+4	13478	12260.3	0	13478
+5	4147	3065.1	0	4147
+6	2076	766.3	0	2076
+7	1497	191.6	0	1497
+8	1283	47.9	0	1283
+9	1266	12.0	0	1189 77
+10	1381	3.0	1	1213 168
+11	1181	0.7	1	1097 84
+12	1170	0.2	1	1126 44
+13	969	0.0	1	952 17
+14	1063	0.0	1	1029 34
+15	1010	0.0	1	987 23
+16	838	0.0	1	820 18
+17	916	0.0	1	882 34
+18	881	0.0	1	856 25
+19	2751	0.0	1	2695 56
+20	432	0.0	1	420 12
+21	201	0.0	1	189 12
+22	472	0.0	1	466 6
+23	611	0.0	1	604 7
+24	1109	0.0	1	1081 28
+25	272	0.0	1	263 9
+26	543	0.0	1	524 19
+27	1211	0.0	1	1190 21
+28	252	0.0	1	242 10
+29	462	0.0	1	454 8
+30	400	0.0	1	393 7
+31	128	0.0	1	125 3
+32	327	0.0	1	317 10
+33	287	0.0	1	281 6
+34	898	0.0	1	884 14
+35	278	0.0	1	269 9
+36	27	0.0	1	20 7
+37	182	0.0	1	180 2
+38	65	0.0	1	58 7
+39	308	0.0	1	299 9
+40	159	0.0	1	153 6
+41	15	0.0	1	14 1
+42	98	0.0	1	98
+43	169	0.0	1	161 8
+44	74	0.0	1	69 5
+45	112	0.0	1	106 6
+46	62	0.0	1	61 1
+47	199	0.0	1	196 3
+48	25	0.0	1	21 4
+49	59	0.0	1	53 6
+50	90	0.0	1	80 10
+51	40	0.0	1	38 2
+52	44	0.0	1	41 3
+53	41	0.0	1	36 5
+54	57	0.0	1	54 3
+55	17	0.0	1	7 10
+56	40	0.0	1	36 4
+57	39	0.0	1	36 3
+58	17	0.0	1	16 1
+59	47	0.0	1	42 5
+60	63	0.0	1	59 4
+61	36	0.0	1	29 7
+62	12	0.0	1	8 4
+63	7	0.0	1	7
+64	30	0.0	1	23 7
+65	7	0.0	1	3 4
+66	13	0.0	1	9 4
+67	7	0.0	1	6 1
+68	6	0.0	1	3 3
+69	8	0.0	1	6 2
+70	12	0.0	1	5 7
+71	4	0.0	1	2 2
+72	10	0.0	1	7 3
+73	5	0.0	1	3 2
+74	11	0.0	1	7 4
+75	17	0.0	1	13 4
+76	10	0.0	1	5 5
+77	5	0.0	1	5
+78	3	0.0	1	1 2
+79	4	0.0	1	0 4
+80	14	0.0	1	4 10
+81	7	0.0	1	1 6
+82	13	0.0	1	5 8
+83	10	0.0	1	7 3
+84	7	0.0	1	1 6
+85	12	0.0	1	6 6
+86	2	0.0	1	1 1
+87	10	0.0	1	4 6
+88	9	0.0	1	7 2
+89	16	0.0	1	11 5
+90	10	0.0	1	7 3
+91	19	0.0	1	15 4
+92	16	0.0	1	12 4
+93	21	0.0	1	16 5
+94	17	0.0	1	14 3
+95	22	0.0	1	21 1
+96	61	0.0	1	55 6
+97	21	0.0	1	17 4
+98	22	0.0	1	20 2
+99	15	0.0	1	14 1
+100	10	0.0	1	9 1
+101	16	0.0	1	12 4
+102	18	0.0	1	15 3
+103	20	0.0	1	19 1
+104	21	0.0	1	20 1
+105	25	0.0	1	20 5
+106	38	0.0	1	35 3
+107	27	0.0	1	25 2
+108	32	0.0	1	27 5
+109	31	0.0	1	27 4
+110	33	0.0	1	27 6
+111	29	0.0	1	22 7
+112	30	0.0	1	26 4
+113	25	0.0	1	22 3
+114	39	0.0	1	36 3
+115	44	0.0	1	38 6
+116	37	0.0	1	33 4
+117	32	0.0	1	25 7
+118	44	0.0	1	42 2
+119	58	0.0	1	52 6
+120	59	0.0	1	53 6
+121	65	0.0	1	62 3
+122	85	0.0	1	66 19
+123	391	0.0	1	363 28
+124	79	0.0	1	73 6
+125	55	0.0	1	55
+126	48	0.0	1	46 2
+127	71	0.0	1	69 2
+128	66	0.0	1	62 4
+129	64	0.0	1	63 1
+130	76	0.0	1	72 4
+131	261	0.0	1	240 21
+132	76	0.0	1	68 8
+133	59	0.0	1	56 3
+134	86	0.0	1	79 7
+135	64	0.0	1	62 2
+136	69	0.0	1	67 2
+137	76	0.0	1	71 5
+138	83	0.0	1	81 2
+139	66	0.0	1	64 2
+140	83	0.0	1	79 4
+141	64	0.0	1	59 5
+142	65	0.0	1	63 2
+143	77	0.0	1	72 5
+144	63	0.0	1	60 3
+145	73	0.0	1	66 7
+146	98	0.0	1	95 3
+147	64	0.0	1	57 7
+148	73	0.0	1	68 5
+149	95	0.0	1	81 14
+150	384	0.0	1	358 26
+
+RUN STATISTICS FOR INPUT FILE: K11_FKDN240093289-1A_223TW2LT4_L3_2.fq.gz
+=============================================
+3138639 sequences processed in total
+
+Total number of sequences analysed for the sequence pair length validation: 3138639
+
+Number of sequence pairs removed because at least one read was shorter than the length cutoff (20 bp): 55550 (1.77%)

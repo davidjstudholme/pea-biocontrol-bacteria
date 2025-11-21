@@ -1,0 +1,129 @@
+
+Running self-nucmer on /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna
+[RUNNING:] nucmer --maxmatch --nosimplify --prefix=seq_seq2391318 /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna 2>/dev/null
+[RUNNING:] show-coords -r -I 97 -L 75 -T seq_seq2391318.delta | awk '$1 != $3 || $2 != $4 && $8==$9 {print}' > seq_seq2391318.coords
+
+Repeat coords for all references found.
+Self-NUCmer complete
+==================================================================
+Aligning to the reference genome /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna
+
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_DSM7
+
+NUCmer on all reference genomes complete.
+==================================================================
+
+runContigNUCmer.pl -r /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna -q /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir -d /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results -l /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/contigs_list.txt -t 1 -y 2 2>>/data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree.error >> /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree.log
+
+
+Using given reference:  /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_UASWS1607_BA5_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_UCMB5140__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__oryzicola_KACC_18228_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_KCTC_13012_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_NRRL_B_59289__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_NRRL_BD_154__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_BK_contig
+Running nucmer on B__amyloliquefaciens_DSM7_EU07_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_MN_13__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_YN_2A_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_HN_Q_8__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_TF28__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_BA_26_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_CF57_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_CHBv2_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_PMB04_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_FS1092_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_INH2_4b_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_MTUC2_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_PT4_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_EM5_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_A4P130_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_DE0432_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_DE0189__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_subsp_plantarum_FZB42_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_DMW1_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_BPC6__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_BE2_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_HU_91__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_K11_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_QST713__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_2987tsa1__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_UOX_CM19_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_DE0372_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_Y_4__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_CM35_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_CM5_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_TPS17__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_AP194__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_MSL_160_2_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_DE0064_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_BS006__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__siamensis_KCTC_13613_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_UCMB5036__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__velezensis_CFSAN034339__contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__amyloliquefaciens_ALB79_contig
+Running nucmer on B__amyloliquefaciens_DSM7_B__methylotrophicus_CBMB205_contig
+NUCmer on all contig/draft genomes complete.
+
+
+buildSNPDB.pl -i /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results -r /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/files/B__amyloliquefaciens_DSM7.fna -l /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/working_list.txt -p B_velezensis_FastTree -c 0 -g 0.1 2>>/data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree.error >> /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree.log
+
+Reading Gaps file.
+B__velezensis_UCMB5140__contig covered 0.87004 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_EM5_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_K11_contig covered 0.86591 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_UASWS1607_BA5_contig covered 0.86842 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_BK_contig covered 0.87832 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_PT4_contig covered 0.87507 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_CFSAN034339__contig covered 0.87862 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_PMB04_contig covered 0.86842 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_BE2_contig covered 0.87905 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__oryzicola_KACC_18228_contig covered 0.87092 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_UCMB5036__contig covered 0.87026 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_AP194__contig covered 0.87606 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_DE0432_contig covered 0.86839 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_ALB79_contig covered 0.86895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_KCTC_13012_contig covered 0.86867 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_DMW1_contig covered 0.87024 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_Y_4__contig covered 0.86951 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_TF28__contig covered 0.86713 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_MN_13__contig covered 0.87162 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_CM35_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_UOX_CM19_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_A4P130_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_INH2_4b_contig covered 0.87024 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_CF57_contig covered 0.87336 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_CM5_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_subsp_plantarum_FZB42_contig covered 0.85810 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_BA_26_contig covered 0.87158 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_DE0189__contig covered 0.87858 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+REPEATS covered 0.97246 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_BS006__contig covered 0.87628 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_MTUC2_contig covered 0.86857 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__methylotrophicus_CBMB205_contig covered 0.86708 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__siamensis_KCTC_13613_contig covered 0.85303 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_NRRL_BD_154__contig covered 0.88704 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_BPC6__contig covered 0.87167 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_DE0064_contig covered 0.86847 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_YN_2A_contig covered 0.87245 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_FS1092_contig covered 0.87895 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_MSL_160_2_contig covered 0.87441 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_HU_91__contig covered 0.87342 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_TPS17__contig covered 0.87130 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_QST713__contig covered 0.87870 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__amyloliquefaciens_DSM7 covered 0.99998 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_CHBv2_contig covered 0.87882 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_HN_Q_8__contig covered 0.87336 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_DE0372_contig covered 0.87501 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_NRRL_B_59289__contig covered 0.87477 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+B__velezensis_2987tsa1__contig covered 0.87679 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+EU07_contig covered 0.87740 of the B__amyloliquefaciens_DSM7 (<cutoff = 0.1). It will be used to build SNP tree and matrix.
+Printing Summary Statistics.
+Creating SNP alignment.
+Creating SNP stats file. 
+SNP alignment complete.
+Reconstructing phylogeny using FastTree
+export OMP_NUM_THREADS=1; FastTree -quiet -nt -gtr < /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree_all_snp_alignment.fna > /data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree_all.fasttree 2>>/data/djs217/PROJECTS/17_mahmut_bacteria/09_phame/03_workdir/results/B_velezensis_FastTree.error 
+
+Tree phylogeny complete.

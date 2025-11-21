@@ -1,0 +1,5 @@
+FZB24.unicycler.assembly.fasta
+GCF_003073255.1_ASM307325v1_genomic.fna
+GCF_019997305.2_ASM1999730v2_genomic.fna
+GCF_041520185.1_ASM4152018v1_genomic.fna
+QST713.unicycler.assembly.fasta

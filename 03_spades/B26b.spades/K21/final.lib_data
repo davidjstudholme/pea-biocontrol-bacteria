@@ -1,0 +1,31 @@
+---
+max read length: 150
+nomerge max read length: 150
+average read length: 147.596
+average coverage: 48.2716
+libraries:       
+    - type:            paired-end
+      orientation:     fr
+      left reads:      
+        - /data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/B26b.spades/corrected/B26b.1.fq.00.0_0.cor.fastq.gz
+      right reads:     
+        - /data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/B26b.spades/corrected/B26b.2.fq.00.0_0.cor.fastq.gz
+      single reads:    
+        - /data/djs217/PROJECTS/17_mahmut_bacteria/03_spades/B26b.spades/corrected/B26b._unpaired.00.0_0.cor.fastq.gz
+      data:            
+        unmerged read length: 150
+        merged read length: 0
+        insert size mean: 0
+        insert size deviation: 0
+        insert size left quantile: 0
+        insert size right quantile: 0
+        insert size median: 0
+        insert size mad: 0
+        insert size distribution: {  }
+        pi threshold:    0
+        binary converted: true
+        single reads mapped: false
+        library index:   0
+        number of reads: 9119212
+        total nucleotides: 1345955051
+...
